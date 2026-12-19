@@ -1,0 +1,60 @@
+{
+	"isOpen": true,
+	"isOpenYZ": false,
+	"NewestVersion": "2.7.1",
+	"FileURL": "",
+	"levelList": "8-21-51-22-36-1-18-5-19-16-2-46-53-23-3-13-14-10-7-17-52-12-11-4-20-6",
+	"WeeklyID": 1,
+	"AccuracyID": 53,
+	"HeartNum": 6,
+	"WeeklyCNS": "9.26 - ",
+	"WeeklyCNT": "9.26 - ",
+	"WeeklyEN": "9.26 - ",
+	"WeeklyOpen": true,
+	"players": [{
+			"PlayerID": "55cda4f5e6f35c50954feb5c309973af8ed79db4",
+			"PlayerName": "银质发射器",
+			"isBan": false
+		},
+        {
+			"PlayerID": "87D3093B-0D67-4BA9-A2D8-F6A99AA4A21D",
+			"PlayerName": "AΣaΗiηα",
+			"isBan": false
+		},
+        {
+			"PlayerID": "AA38EF07-25B7-46A4-978F-C3F42497CC07",
+			"PlayerName": "꒰ᐡ´т ‧̫ т ̀ ᐡ꒱",
+			"isBan": false
+		},
+        {
+			"PlayerID": "57C1421A-3F4D-4902-B0EA-2697BB9EAADB",
+			"PlayerName": "覆盖文件助手",
+			"isBan": false
+		},
+        {
+			"PlayerID": "24E37EA4-D1BB-4CF9-B2E2-0F7505E4B041",
+			"PlayerName": "戴米克",
+			"isBan": false
+		},
+        {
+			"PlayerID": "4A136290-1175-455B-AC87-EDD9470CFABE",
+			"PlayerName": "了反写字名把心小不",
+			"isBan": false
+		},
+        {
+			"PlayerID": "faf67f4b9c06076aaf3baa438e4da3e683c7e530",
+			"PlayerName": "影龙",
+			"isBan": false
+		},
+        {
+            "PlayerID": "B60A0C8C-6DB1-42AE-804E-017E1C006093",
+            "PlayerName": "覆盖文件助手",
+            "isBan": false
+        },
+        {
+            "PlayerID": "387902E0-2DD5-479E-A78E-AE6F5FA4C17E",
+            "PlayerName": "时欢",
+            "isBan": false
+        }
+	]
+}

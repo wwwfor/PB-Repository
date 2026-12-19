@@ -1,0 +1,3163 @@
+{
+	"isOpen": true,
+	"isOpenYZ": false,
+	"NewestVersion": "2.7.1",
+	"FileURL": "",
+	"levelList": "8-21-51-22-36-1-18-5-19-16-2-46-53-23-3-13-14-10-7-17-52-12-11-4-20-6",
+	"WeeklyID": 20,
+	"AccuracyID": 53,
+	"HeartNum": 10,
+	"WeeklyCNS": "11.14 - 11.20",
+	"WeeklyCNT": "11.14 - 11.20",
+	"WeeklyEN": "11.14 - 11.20",
+	"WeeklyOpen": true,
+	"players": [{
+			"PlayerID": "faf67f4b9c06076aaf3baa438e4da3e683c7e530",
+			"PlayerName": "影龙",
+			"isBan": false
+		},
+        {
+			"PlayerID": "bb2414b226f6f88b0657d952f853b1fdeb05f81b",
+			"PlayerName": "Naaka",
+			"isBan": false
+		},
+		{
+			"PlayerID": "55cda4f5e6f35c50954feb5c309973af8ed79db4",
+			"PlayerName": "Silvenser",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "34534b24905892a0c20dad463a27717e",
+			"PlayerName": "美码失衡",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "feb17f1875649aeef1906ab284535c48",
+			"PlayerName": "银质发射器",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "9395355b1541bfcaf32e607e301df7c5",
+			"PlayerName": "ShootingStar",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "e4c92f31109baff73fab9502144cc4c2",
+			"PlayerName": "世俗",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "de6334de93f0d099509cfba726c8b95c",
+			"PlayerName": "Byufdhy",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a1546ee3af14a2901cb58512d1ff6b05",
+			"PlayerName": "狗鼻子卖完了",
+			"isBan": false
+		},
+		{
+			"PlayerID": "0f55d9a17de3e0e27470eeffca38d56a",
+			"PlayerName": "滑稽",
+			"isBan": false
+		},
+		{
+			"PlayerID": "1538dff20f1dfdcf0e20e53dc33a13f0",
+			"PlayerName": "TheBlueFire",
+			"isBan": false
+		},
+		{
+			"PlayerID": "91a7c3d3574e9872414e6679a6a65edb",
+			"PlayerName": "L1felin3.",
+			"isBan": false
+		},
+		{
+			"PlayerID": "c1a084e2031a5b4736ae99bdc0afa527",
+			"PlayerName": "Kstf",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "a91ee8c93c6886392627253dda40b8d9",
+			"PlayerName": "墨池",
+			"isBan": false
+		},
+		{
+			"PlayerID": "29bdb55572f169af27d8dfd2d1c83805",
+			"PlayerName": "阿糖",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "bb305627dbebdf58cc40a17bafe9b689",
+			"PlayerName": "zhujianX_Offical",
+			"isBan": false
+		},
+		{
+			"PlayerID": "649ba7aaae1f364faf05276ea3061e27",
+			"PlayerName": "White DR",
+			"isBan": false
+		},
+		{
+			"PlayerID": "47383774bef04ac3526cb523d97d85fc",
+			"PlayerName": "哈密瓜",
+			"isBan": false
+		},
+		{
+			"PlayerID": "bca8dbde38038fdf3db58c81e859db10",
+			"PlayerName": "影龙",
+			"isBan": false
+		},
+		{
+			"PlayerID": "80ea0a90d186280473f9f71d6326d127",
+			"PlayerName": "hzh",
+			"isBan": false
+		},
+		{
+			"PlayerID": "bb0234f32792f055c29dc3e50c6fdfb8acf5392c",
+			"PlayerName": "Byufdhy",
+			"isBan": false,
+			"isDeveloper": true
+		},
+		{
+			"PlayerID": "4136f415683051afde2d3967f61654bd",
+			"PlayerName": "风铃",
+			"isBan": false
+		},
+		{
+			"PlayerID": "dfc504bdb61c9ef6db312ac8b0f98852",
+			"PlayerName": "孤独",
+			"isBan": false
+		},
+		{
+			"PlayerID": "34899c7056a6c8d68761c9763a8e1654",
+			"PlayerName": "赤豆",
+			"isBan": false
+		},
+		{
+			"PlayerID": "38029b889f16700f920043bf60beaa1a",
+			"PlayerName": "Syriacus",
+			"isBan": false
+		},
+		{
+			"PlayerID": "222f599bd957cdf30ba61904042b57ec",
+			"PlayerName": "小雨",
+			"isBan": false
+		},
+		{
+			"PlayerID": "d76d5a2ea4f3cf468a4684a4700ae105",
+			"PlayerName": "Disheng_DS",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a91afb847fe64fe0cfd73e0579dfaaa8",
+			"PlayerName": "Inyourarms",
+			"isBan": false
+		},
+		{
+			"PlayerID": "c578c88fb0a163d050fe97ce51f3005c",
+			"PlayerName": "坚果XR",
+			"isBan": false
+		},
+		{
+			"PlayerID": "b245d8bebde2dc3daa44bc86752cf4b5",
+			"PlayerName": "Mnai",
+			"isBan": false
+		},
+		{
+			"PlayerID": "d683538975f5b952aa6ca85151b3a0a1",
+			"PlayerName": "TG-MT",
+			"isBan": false
+		},
+		{
+			"PlayerID": "e7e39e188afaf79e3cfd7567d94036cd",
+			"PlayerName": "落差感",
+			"isBan": false
+		},
+		{
+			"PlayerID": "21d0692fa20e1275c769bc2ac9eee0b8",
+			"PlayerName": "风",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a2c3a352468321f2f225fc599a39455a",
+			"PlayerName": "Øpɑrlth",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a5c03d340e0e207f5ec2c9a573c9b1b2",
+			"PlayerName": "ciki-二哥",
+			"isBan": false
+		},
+		{
+			"PlayerID": "bf349f302a72aca861b586f96a1f0150",
+			"PlayerName": "夏",
+			"isBan": false
+		},
+		{
+			"PlayerID": "83f22f656c18e3d9eb5b5e480d3f62ff",
+			"PlayerName": "TX",
+			"isBan": false
+		},
+		{
+			"PlayerID": "3e42132f967842c622298d280e12d53e",
+			"PlayerName": "RS马长明",
+			"isBan": false
+		},
+		{
+			"PlayerID": "40fb110d3176463d37d69ee0565dae8e",
+			"PlayerName": "E",
+			"isBan": false
+		},
+		{
+			"PlayerID": "ee541db67400649a9cdc0605de2dd9eb",
+			"PlayerName": "无颖",
+			"isBan": false
+		},
+		{
+			"PlayerID": "fe6b74cb1142f4bfed3bcc62531f3b2b",
+			"PlayerName": "RSDL音游小熹（开学勿踢）",
+			"isBan": false
+		},
+		{
+			"PlayerID": "944e26bc19261b09d09fbfde77ccbc9b",
+			"PlayerName": "Cy瓜",
+			"isBan": false
+		},
+		{
+			"PlayerID": "53a8eb586c576fa8d885e10af5a35951",
+			"PlayerName": "墨染九州-Pluto.",
+			"isBan": false
+		},
+		{
+			"PlayerID": "ebf87258f5df94620262b4a9827b014f",
+			"PlayerName": "魔法泥巴",
+			"isBan": false
+		},
+		{
+			"PlayerID": "7e331e3e7deba37996ea135c8e2e3c4e",
+			"PlayerName": "□pepsi□",
+			"isBan": false
+		},
+		{
+			"PlayerID": "2c7edf6543026d23e1cce5b9f139c5fc",
+			"PlayerName": "小真寻",
+			"isBan": false
+		},
+		{
+			"PlayerID": "2101726721b4ed32d477ec0c35ec5a83",
+			"PlayerName": "ice",
+			"isBan": false
+		},
+		{
+			"PlayerID": "82b9c1d38df5f11341b38a8d2783e411",
+			"PlayerName": "断潮汐音",
+			"isBan": false
+		},
+		{
+			"PlayerID": "fb89826f8e1fd7d0bed93635fe4a18f3",
+			"PlayerName": "AXIZ",
+			"isBan": false
+		},
+		{
+			"PlayerID": "c249a44ca3abe3c4e6dc7f8d482619f0",
+			"PlayerName": "木落",
+			"isBan": false
+		},
+		{
+			"PlayerID": "f2ccfb2c7af6ea3b57fb5f75b61d3766",
+			"PlayerName": "幻屿.Glorious",
+			"isBan": false
+		},
+		{
+			"PlayerID": "eebebfd26c47346c89e16c69de9f0e31",
+			"PlayerName": "肖瑞希在Nightcord",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a01bc2a23009c69b8e6ecdbbcec2a101",
+			"PlayerName": "篮球",
+			"isBan": true
+		},
+		{
+			"PlayerName": "Steep Peak",
+			"PlayerID": "9d977f4b1dca3898ead5454671555e1e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "一只线",
+			"PlayerID": "51d3601f47c0aabb34ed04c029d0234a",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Alcyoneus",
+			"PlayerID": "5f38f5bcba188a1c0473d8f210343d08",
+			"isBan": false
+		},
+		{
+			"PlayerName": "懒辰哥_limitless",
+			"PlayerID": "d02bf62e2a603a2438f6fdabc17fdf8b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "momo",
+			"PlayerID": "29e38c1c014a70e12f66c6a2b5bf40ce",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Glod-Gun-Fish",
+			"PlayerID": "20c0e860a620eac0f919061a3148a08b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "悲伤的石头",
+			"PlayerID": "91754971f9c490d287233fbe0535ae28",
+			"isBan": false
+		},
+		{
+			"PlayerName": "🤨",
+			"PlayerID": "7f40802dde52e3facef640e891b14c5b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "我的世界大王",
+			"PlayerID": "8c595ece9e7f0929e667a640204712c6",
+			"isBan": false
+		},
+		{
+			"PlayerName": "一路驰骋",
+			"PlayerID": "09832aa6cddd498c3ffae82e5c009854",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS-几何",
+			"PlayerID": "b8c5c23da59c27910f7db2ae7edf1ebf",
+			"isBan": false
+		},
+		{
+			"PlayerName": "执念邪风",
+			"PlayerID": "a21badac7b2671a8c869d1cabac168ed",
+			"isBan": false
+		},
+		{
+			"PlayerName": "不夜归军",
+			"PlayerID": "d12f3c2b045874698e76cb4233d1d296",
+			"isBan": false
+		},
+		{
+			"PlayerName": "凛言乐",
+			"PlayerID": "caf9a6d9f848511d8220f3b6d559541a",
+			"isBan": false
+		},
+		{
+			"PlayerName": "￴￴￴￴￴￴￴￴￴￴￴空白名称",
+			"PlayerID": "50e820ba886b22cc435a5807fcd328e5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "AB玩家",
+			"PlayerID": "cbd83b939fa64bd8073b1c75806cfe37",
+			"isBan": false
+		},
+		{
+			"PlayerName": "jinbu",
+			"PlayerID": "99fde33f24f8f1993519f1693641ccab",
+			"isBan": false
+		},
+		{
+			"PlayerName": "AX半夏",
+			"PlayerID": "e679f1b7755fa16a47280c8d9c36ffae",
+			"isBan": false
+		},
+		{
+			"PlayerName": "CaLaM1TyR",
+			"PlayerID": "cff742025a60780a9f74220220399dc5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "篮球",
+			"PlayerID": "a01bc2a23009c69b8e6ecdbbcec2a101",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Dream≈Moon",
+			"PlayerID": "79e558080830ffe695b703211ce7719d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Sak1tama",
+			"PlayerID": "db8358ef7933f08e780acc3842145bde",
+			"isBan": false
+		},
+		{
+			"PlayerName": "阿希",
+			"PlayerID": "32e5e4d24a90a30181d17e5d2aefa23c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Cuber晨风",
+			"PlayerID": "5990f9d743c38d7eb1ca16cc3d917084",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Calculus2007",
+			"PlayerID": "6758249c0948464907c915a547603c34",
+			"isBan": false
+		},
+		{
+			"PlayerName": "灵屿Rainy",
+			"PlayerID": "db271d33030344913b3683b9a5529436",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Calculus2007",
+			"PlayerID": "b9c85e5ed4aabdb508d273522b091ca0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "星が降ら雨纹",
+			"PlayerID": "601c1c89f4529dd49800e24911979ce5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Swin15aceX❤️莉莉丝.",
+			"PlayerID": "e7b03a9ed082493d7bf458588f21c922",
+			"isBan": false
+		},
+		{
+			"PlayerName": "逐风",
+			"PlayerID": "fe825107635a3a0ef48a2aa46476bf70",
+			"isBan": false
+		},
+		{
+			"PlayerName": "小何",
+			"PlayerID": "8113a67a27500ebcba155d259881d195",
+			"isBan": false
+		},
+		{
+			"PlayerName": "索夏",
+			"PlayerID": "23abd36b31065a303f17229447a5b41f",
+			"isBan": false
+		},
+		{
+			"PlayerName": "小胖有萌新",
+			"PlayerID": "ee2ffe6ba2d5b0aff67581c29ea11c9d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "金色的箜篌",
+			"PlayerID": "5f23eb7d22a959c4e86c2d6a425ddda4",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RD屑玩家",
+			"PlayerID": "936b8452c4eab586602e92cd0df8fb94",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Sky_life",
+			"PlayerID": "a631a882ee1041e0c874220924e0e502",
+			"isBan": false
+		},
+		{
+			"PlayerName": "_Takeuptheshadow_",
+			"PlayerID": "8dd9ffc6bac73ccf9fbfa3a24cbe93af",
+			"isBan": false
+		},
+		{
+			"PlayerName": "实名上网杨永信",
+			"PlayerID": "de6a035e70fa2c759d62021fc4bf17b5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "林果_Apple",
+			"PlayerID": "b62a3094ca86c37ca36a198710a9b6da",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Lcacsaye",
+			"PlayerID": "eb134227d1d1e5e80fafb2a5ee4a3303",
+			"isBan": false
+		},
+		{
+			"PlayerName": "eac70005534171342631c5f572e1d5f4",
+			"PlayerID": "e89ac8f1d09b21db1882ea70c5922715",
+			"isBan": false
+		},
+		{
+			"PlayerName": "stardust'",
+			"PlayerID": "51f301a0eef437ad05243ea3d2d27446",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Thisisgotobuy 生地会考加油",
+			"PlayerID": "f826dc04175d3179af0023fc6c7c7f09",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Starch",
+			"PlayerID": "61567458730832ce2978d918cb4c94bb",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Dropping Camelia",
+			"PlayerID": "a9793bfff9c49f1486c14bcc721fcbea",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ICMT",
+			"PlayerID": "36a3eb6023c5614235bfad050260fd7b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "⿻",
+			"PlayerID": "9e561da60ca63e963325137395d56009",
+			"isBan": false
+		},
+		{
+			"PlayerName": "蓝蔷薇",
+			"PlayerID": "9631a4619f86cab0c54b865f66472f7f",
+			"isBan": false
+		},
+		{
+			"PlayerName": "尴尬哈士奇",
+			"PlayerID": "f895aededfcb08e2ed13636a4c3e76fa",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Chilly breeze",
+			"PlayerID": "b1f1a6030925150d69f19fb2b46e4a29",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RestIP_Void",
+			"PlayerID": "824f70e08565df0f352b5844db2cd91e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "社会你猴哥",
+			"PlayerID": "570ba986f5b5c7173919e65fafc79649",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Bing-Star",
+			"PlayerID": "7ad308db61a9015de25a21991a1992d0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "幻影",
+			"PlayerID": "aa6927c683a65a1cde9e45ca6631e7f1",
+			"isBan": false
+		},
+		{
+			"PlayerName": "平静の上班族",
+			"PlayerID": "cfd11595cf8916137665a4e5ab49eb97",
+			"isBan": false
+		},
+		{
+			"PlayerName": "maybe糖糖",
+			"PlayerID": "6a04699056d8626e92cc7412bb708a52",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS.暗月",
+			"PlayerID": "e4f94f153b5a7553a59a3119d0f41132",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Silver滢.",
+			"PlayerID": "a7bbc3e3c85ea0862e422960b523ee53",
+			"isBan": false
+		},
+		{
+			"PlayerName": "?",
+			"PlayerID": "f77087e817f74d43d0897a37f1213a7d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "SSES.",
+			"PlayerID": "f77087e817f74d43d0897a37f1213a7d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RSDL小七（开学别踢）",
+			"PlayerID": "81e1d3f9e40aadfafdd8c219102ef967",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Jack",
+			"PlayerID": "ae4a7a11a6c28d6ad76b728e9fbc32d7",
+			"isBan": false
+		},
+		{
+			"PlayerName": "喵awa",
+			"PlayerID": "dfceb2fc36521ed4cc5fb1e91ec883ef",
+			"isBan": false
+		},
+		{
+			"PlayerName": "帅气的耗子",
+			"PlayerID": "55943f9fe2705b41e9604dd844b58a4a",
+			"isBan": false
+		},
+		{
+			"PlayerName": "娜娜米",
+			"PlayerID": "64eddedcecc9d6df4c8ad574053ba51b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "彩虹风雨-Artificial",
+			"PlayerID": "6afcb79897e203267b22ed2303dfb0a7",
+			"isBan": false
+		},
+		{
+			"PlayerName": "政",
+			"PlayerID": "e88265617c2e12aca73f60d8d2c10294",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS-航行",
+			"PlayerID": "f7bde01c37413d8526eebc5549d820b8",
+			"isBan": false
+		},
+		{
+			"PlayerName": "四叶草",
+			"PlayerID": "31209e76507db6a0e13626d23accf96b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "嘟纸",
+			"PlayerID": "ee308c5b2fccfb8a15c47c593c07f2dc",
+			"isBan": false
+		},
+		{
+			"PlayerName": "彩虹风雨-Artificial",
+			"PlayerID": "6afcb79897e203267b22ed2303dfb0a7",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS新手",
+			"PlayerID": "6eb105a9b0754b94a57b83f72d33eab5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "い岁梦时流逝べ",
+			"PlayerID": "873d18b15a89484536362218c3c247b0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "张",
+			"PlayerID": "110cd60249597542bf2912f1688cda0e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "哈基辰",
+			"PlayerID": "399ebf52ddd7f67e7916d46febe1c358",
+			"isBan": false
+		},
+		{
+			"PlayerName": "夢重幕_ムムアイナ",
+			"PlayerID": "5c9cc357e86fdd3028c66da5fb54fd7d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "11岁林莹的赤色帝国",
+			"PlayerID": "eac70005534171342631c5f572e1d5f4",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RSPACE",
+			"PlayerID": "d838c65b3b9ac15f0b1b83ac44e68215",
+			"isBan": false
+		},
+		{
+			"PlayerName": "SUNSET",
+			"PlayerID": "bb1113dbe5303c0d516f70f5beed67ad",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ISTFP",
+			"PlayerID": "fbbf9b2ecb186ffed255af6b4b721378",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS灼热未来",
+			"PlayerID": "181fcfc26a91270bf76be0ef47150621",
+			"isBan": false
+		},
+		{
+			"PlayerName": "不知道",
+			"PlayerID": "de3e2e3d1ad241fc4d5472edb39c1399",
+			"isBan": false
+		},
+		{
+			"PlayerName": "XCVBGMLp",
+			"PlayerID": "543926392810656dea45b419e128f65a",
+			"isBan": false
+		},
+		{
+			"PlayerName": "qwqtitRS",
+			"PlayerID": "649af721e419c94d78d72939ad4d9bfd",
+			"isBan": false
+		},
+		{
+			"PlayerName": "rsr（开学别踢）",
+			"PlayerID": "76f1aeeca980a3da9f206a06ee9f8a5a",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Endless-Time",
+			"PlayerID": "02d0b2c4c82c39c8bb4a3cf81393f65e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "聋的传人旋风",
+			"PlayerID": "e6385bf041ea4a1a58bfec8847fbfdf5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "iz",
+			"PlayerID": "67c30561e2fba2d85f4cc3fe371e7739",
+			"isBan": false
+		},
+		{
+			"PlayerName": "nnnnnn",
+			"PlayerID": "c64b88fe27747008b2bca71e134a34d1",
+			"isBan": false
+		},
+		{
+			"PlayerName": "非文",
+			"PlayerID": "48985a52ae1a4440b0ba872720a7300e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "哈基星",
+			"PlayerID": "958fa6a0c2b99740d4341c5d683396b6",
+			"isBan": false
+		},
+		{
+			"PlayerName": "张嵩岭",
+			"PlayerID": "110cd60249597542bf2912f1688cda0e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "橘心花语",
+			"PlayerID": "0fc29559d3912132583357d575a80db4",
+			"isBan": false
+		},
+		{
+			"PlayerName": "自我の葬歌",
+			"PlayerID": "a95df8fdec1b8eba59fccb2c5a65fac9",
+			"isBan": false
+		},
+		{
+			"PlayerName": "匕廿申A",
+			"PlayerID": "90a3945a3bf7c4ef504a9095caab67a5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ncyczswoe（不开学也勿踢）",
+			"PlayerID": "3288b11a34e40b893a208b3ab391b896",
+			"isBan": false
+		},
+		{
+			"PlayerName": "小玉米演insist",
+			"PlayerID": "720d8860a220c5ac1e4a1ad3d6591d87",
+			"isBan": false
+		},
+		{
+			"PlayerName": "T氏",
+			"PlayerID": "8e1ae9265c6931ec53ce8bc93ac05d5c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "抖壶Z",
+			"PlayerID": "1589a9e38572dd939f2ca3bb4321ac78",
+			"isBan": false
+		},
+		{
+			"PlayerName": "陳",
+			"PlayerID": "42b1815d0c405ad7ec4d9b3b8aeb6bf7",
+			"isBan": false
+		},
+		{
+			"PlayerName": "可爱_天花",
+			"PlayerID": "ded2474212454ba934f188789565086d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "果果",
+			"PlayerID": "6c06091cc26b648d8ecb55b50080bbd3",
+			"isBan": false
+		},
+		{
+			"PlayerName": "小小滴Geopelia",
+			"PlayerID": "7d32f488c69930eb685873cbf5f947aa",
+			"isBan": false
+		},
+		{
+			"PlayerName": "手kun",
+			"PlayerID": "043483b14235fdbe1905fc259cf56630",
+			"isBan": false
+		},
+		{
+			"PlayerName": "堕落媛媛烟",
+			"PlayerID": "2a1773b9a8d761369a8fac78826cb503",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Endless-Time",
+			"PlayerID": "02d0b2c4c82c39c8bb4a3cf81393f65e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "F.L.S.",
+			"PlayerID": "7d0171a62688b5e8c1273b41e8386ca7",
+			"isBan": false
+		},
+		{
+			"PlayerName": "SB",
+			"PlayerID": "d0a78bfee7f829eagf8e7c51322fad1f",
+			"isBan": true
+		},
+		{
+			"PlayerName": "昏梦(狂)",
+			"PlayerID": "f71aa230c4ff972b813dbc73abce3e17",
+			"isBan": false
+		},
+		{
+			"PlayerName": "haipi",
+			"PlayerID": "5f1735495dd7e6b76202c5df1011de3c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ccc5558",
+			"PlayerID": "2d5a85a16a5a7e5607183b53e794dde0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "牢J_是菊长吖",
+			"PlayerID": "ad7f98e271fb43e3780a39d270f8404c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "XEOOGAA（Rolling Sky）",
+			"PlayerID": "b2a0a09b5ead49f34b0c7613169fcc74",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Walker#88541",
+			"PlayerID": "26d641aa6f89c070dc84faff0438db3a",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS最好玩",
+			"PlayerID": "d14edac9023757f9d1cbb15ea14f944b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "1",
+			"PlayerID": "1997c2577a3b161f82bd433ea1b0b7e2",
+			"isBan": false
+		},
+		{
+			"PlayerName": "1",
+			"PlayerID": "31f42a7d06764ebb6ec36ac726157436",
+			"isBan": false
+		},
+		{
+			"PlayerName": "BackCamera03325",
+			"PlayerID": "eb75bacc6ec4e5eb1c0a1f5314cc132b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "樹",
+			"PlayerID": "7fd079de0ed9974269d92aae038b3612",
+			"isBan": false
+		},
+		{
+			"PlayerName": "W1nter-L",
+			"PlayerID": "327406636c9cb32407b9b8acfc0f2cf3",
+			"isBan": false
+		},
+		{
+			"PlayerName": "忧郁の南瓜怪",
+			"PlayerID": "a17b015a69abef55d7b1b621a2d7ef06",
+			"isBan": false
+		},
+		{
+			"PlayerName": "冰仙子呀",
+			"PlayerID": "7111b5c76dcea9f04b9916b95256e151",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Wansheng",
+			"PlayerID": "e692e1aeaeFac1cddb3441962bdcfba8",
+			"isBan": false
+		},
+		{
+			"PlayerName": "楚天-y",
+			"PlayerID": "4407f0bd185280c65689fc6b5aebcae0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "小月光",
+			"PlayerID": "9f1ea1f73ded65d26ab3dfcc58432e9c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "無垠星",
+			"PlayerID": "4e82a8464d686453b0324779abe62174",
+			"isBan": false
+		},
+		{
+			"PlayerName": "道长",
+			"PlayerID": "3d90455918f9d52045882f18bed4d798",
+			"isBan": false
+		},
+		{
+			"PlayerName": "亡者的毛衣",
+			"PlayerID": "46417d960b1131758c9337952db38a5e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "一只爱玩饭制的香蕉娘",
+			"PlayerID": "d2123ddd54b02982fb8784a854134240",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ALLen",
+			"PlayerID": "1e55d8170173e12c388a68d0368063c0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "啦啦啦",
+			"PlayerID": "cd84c8a67e77016ed6584576e0a12ae0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "孤单寂寞冷",
+			"PlayerID": "97325f4bda6ea0018c55a73e23305713",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS.114514（开学勿踢）",
+			"PlayerID": "95ec21c5753eacd8df97f4f5721f9fdf",
+			"isBan": false
+		},
+		{
+			"PlayerName": "SMYXZXKB",
+			"PlayerID": "78f24b4bb8222c4f04a6a12680f9ad3c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS_Liu",
+			"PlayerID": "b84d86a3f8b89957bc29343d204ed0d0",
+			"isBan": false
+		},
+		{
+			"PlayerName": "欧阳明",
+			"PlayerID": "7ca33087e5826efcf0749dfab4bb2762",
+			"isBan": false
+		},
+		{
+			"PlayerName": "[CENSORED]",
+			"PlayerID": "7b28c27f0c126728598557dcd43a250d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ADX",
+			"PlayerID": "766959519fe10778d6b32af31a501af1",
+			"isBan": false
+		},
+		{
+			"PlayerName": "终抑",
+			"PlayerID": "4327179b984b8be9a33e45961fda4cfb",
+			"isBan": false
+		},
+		{
+			"PlayerName": "纯路人",
+			"PlayerID": "8eaa60131988b8f42f95bef314cba644",
+			"isBan": false
+		},
+		{
+			"PlayerName": "C——C——",
+			"PlayerID": "00797fbbf9030becc0bf3faaba540ed1",
+			"isBan": false
+		},
+		{
+			"PlayerName": "48K絶帥",
+			"PlayerID": "e304e564be2aee7c5c5f0f57f4f45bca",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Explore-RS",
+			"PlayerID": "1ef726e78b87fbbbd7d719f2c7d0e27b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "炭黑焰星black",
+			"PlayerID": "1a72d39448ae34439b232e0711c23afb",
+			"isBan": false
+		},
+		{
+			"PlayerName": "飞飞",
+			"PlayerID": "7b28c27f0c126728598557dcd43a250d",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Instay",
+			"PlayerID": "002497b79a529cfb9690614406735405",
+			"isBan": false
+		},
+		{
+			"PlayerName": "久.",
+			"PlayerID": "98c6778d34e307c0370502a76d206f2c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Skylone",
+			"PlayerID": "b1c31cffeaacf2c86baf482d078f6e12",
+			"isBan": false
+		},
+		{
+			"PlayerName": "一只迷路的Losting",
+			"PlayerID": "8d96e112d07aeb328125b898dd22445f",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Qcyy.",
+			"PlayerID": "ebc1aecde708ba2213a996e3c4bb22d6",
+			"isBan": false
+		},
+		{
+			"PlayerName": "茂",
+			"PlayerID": "61e3306c59158787c1ed22d85831e48b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "游园春光",
+			"PlayerID": "05ce0b5b313e12427b69f52a9632ef3a",
+			"isBan": false
+		},
+		{
+			"PlayerName": "一只aftert",
+			"PlayerID": "361ca44760da259d74a21165c1e5cef4",
+			"isBan": false
+		},
+		{
+			"PlayerName": "罗卜两块五一斤",
+			"PlayerID": "d6fdf2dcfda8d61852a18f0d0a5b5224",
+			"isBan": false
+		},
+		{
+			"PlayerID": "aa8514349eaf4a1a47232b499574e7b8",
+			"PlayerName": "u Forever",
+			"isBan": false
+		},
+		{
+			"PlayerID": "e6b6b33d23a2f7d37d923223f10f4324",
+			"PlayerName": "FlDr",
+			"isBan": false
+		},
+		{
+			"PlayerID": "1d8c2c5c9f8138a5f928db2256897ee7",
+			"PlayerName": "Denifity",
+			"isBan": false
+		},
+		{
+			"PlayerID": "e1f8bb5facbfe072efcad32a84ae6d93",
+			"PlayerName": "-wind-",
+			"isBan": false
+		},
+		{
+			"PlayerID": "2c91af0d1241d994da2a9a1ab84eb685",
+			"PlayerName": "hueir",
+			"isBan": false
+		},
+		{
+			"PlayerID": "76e40dceac8c8e15784d607c9a991db1",
+			"PlayerName": "冲焰_DazzleDash",
+			"isBan": false
+		},
+		{
+			"PlayerID": "b155d9b0f9e09ccc93f3a78f8ca34efc",
+			"PlayerName": "Bystander",
+			"isBan": false
+		},
+		{
+			"PlayerID": "6493e88bc20bb5fa9c2b17850afd8df5",
+			"PlayerName": "illusion",
+			"isBan": false
+		},
+		{
+			"PlayerID": "b84d86a3f8b89957bc29343d204ed0d0",
+			"PlayerName": "Liu_",
+			"isBan": false
+		},
+		{
+			"PlayerID": "257e4b504621c7746c388f9fc3c522b8",
+			"PlayerName": "Atoscope_OvO",
+			"isBan": false
+		},
+		{
+			"PlayerID": "09456ba330d7aaede8f6ac8f5cc92427",
+			"PlayerName": "x",
+			"isBan": false
+		},
+		{
+			"PlayerID": "9e35250c10835443839b2125505d480f",
+			"PlayerName": "格子✩~",
+			"isBan": false
+		},
+		{
+			"PlayerID": "48cda1ccc58ee73432652528fa921350",
+			"PlayerName": "L.H.C",
+			"isBan": false
+		},
+		{
+			"PlayerID": "d35205733561ab88a2a356356468e1ff",
+			"PlayerName": "艾迪森",
+			"isBan": false
+		},
+		{
+			"PlayerID": "375f4135f483a3c38a851d6fec366d06",
+			"PlayerName": "罗德",
+			"isBan": false
+		},
+		{
+			"PlayerID": "897c9e6bed489aaa4bec40015c530852",
+			"PlayerName": "趣事多",
+			"isBan": false
+		},
+		{
+			"PlayerID": "6ba18a8c6efd7825ce3937ca9be94ed1",
+			"PlayerName": "RS Brazil",
+			"isBan": false
+		},
+		{
+			"PlayerID": "5320142ff4914586bdb431e2d871007a",
+			"PlayerName": "梦-影",
+			"isBan": false
+		},
+		{
+			"PlayerID": "50261820c4a38476830732d19c22bb28",
+			"PlayerName": "旅星",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a57255ef2d00769dfc011d186a9b6b0c",
+			"PlayerName": "qwq",
+			"isBan": false
+		},
+		{
+			"PlayerID": "f81ddee345f13bc25c27e8c55b05a678",
+			"PlayerName": "Twilight_Yonder",
+			"isBan": false
+		},
+		{
+			"PlayerID": "2b03bc442d8718809d81aa75f9ac4d7f",
+			"PlayerName": "WarClock荒区",
+			"isBan": false
+		},
+		{
+			"PlayerID": "8d661b016d44870f79930c31edcf4073",
+			"PlayerName": "毒液豌豆",
+			"isBan": false
+		},
+		{
+			"PlayerID": "41d163f73216c79c00bab7da566bd73e",
+			"PlayerName": "易怒の大哥",
+			"isBan": false
+		},
+		{
+			"PlayerID": "fab85c90740a09bc360895e2cb852eb2",
+			"PlayerName": "HGBG",
+			"isBan": false
+		},
+		{
+			"PlayerID": "f60f14befe6b146ac3c0eb4f2c790a52",
+			"PlayerName": "x411646x",
+			"isBan": false
+		},
+		{
+			"PlayerID": "42bfee65fed7829d20f3c9c49b0e17d4",
+			"PlayerName": "ゞヽ莪ゞヽ開始學會冷漠~",
+			"isBan": false
+		},
+		{
+			"PlayerID": "b1c31cffeaacf2c86baf482d078f6e12",
+			"PlayerName": "Skylone79",
+			"isBan": false
+		},
+		{
+			"PlayerID": "1042175b8d374c4157c94564fcc91cad",
+			"PlayerName": "神夜_9",
+			"isBan": false
+		},
+		{
+			"PlayerID": "8edc4dd0ed7b0fe8abd79a6b0d88afe0",
+			"PlayerName": "G-",
+			"isBan": false
+		},
+		{
+			"PlayerID": "99b95afb3da5b40fddcc2fd7d7c1359f",
+			"PlayerName": "Ayameame",
+			"isBan": false
+		},
+		{
+			"PlayerID": "d0b95c2e1f248ca276353eb85c05a34c",
+			"PlayerName": "落雨是个男孩子",
+			"isBan": false
+		},
+		{
+			"PlayerID": "84d426f67ff45f93bfbbc7ebda76eb18",
+			"PlayerName": "公鹿睡觉",
+			"isBan": false
+		},
+		{
+			"PlayerID": "3785987de9110936ab1783b8e94f6781",
+			"PlayerName": "“存在于此”",
+			"isBan": false
+		},
+		{
+			"PlayerID": "8b3ab4bd85d439437f4aa4ab85a94bf1",
+			"PlayerName": "火锅底料S",
+			"isBan": false
+		},
+		{
+			"PlayerID": "3833a102117e3d592ef9d4d13f527ba6",
+			"PlayerName": "Pessimistic fate",
+			"isBan": false
+		},
+		{
+			"PlayerID": "59bfd24b9fdc32b9362228f518880bcf",
+			"PlayerName": "Teh_Wind",
+			"isBan": false
+		},
+		{
+			"PlayerID": "338a68af7ac5fed7f6a40dc8d1dcf59f",
+			"PlayerName": "nwa regit",
+			"isBan": false
+		},
+		{
+			"PlayerID": "eb3f66c3bd78b7638109f6d739d6a9fb",
+			"PlayerName": "rdsn",
+			"isBan": false
+		},
+		{
+			"PlayerID": "4cc3ebd7c6d22dc89d1125e28c5a790b",
+			"PlayerName": "G",
+			"isBan": false
+		},
+		{
+			"PlayerID": "c18b52125823a64117b7b7a74c3ab19a",
+			"PlayerName": "求.",
+			"isBan": false
+		},
+		{
+			"PlayerID": "72c0c7c5352ee30cd1cb1d0bbd726fb7",
+			"PlayerName": "补药背历史",
+			"isBan": false
+		},
+		{
+			"PlayerID": "da8a2d49d85495cc2de6f9eba56c6305",
+			"PlayerName": "阳帆起航",
+			"isBan": false
+		},
+		{
+			"PlayerID": "bc4ab1cc2be8e06b04d9ac9de43f2208",
+			"PlayerName": "碳烤栗子星琼",
+			"isBan": false
+		},
+		{
+			"PlayerID": "1c03b52d1749cb994ddf4f06d39b2106",
+			"PlayerName": "可爱goat",
+			"isBan": false
+		},
+		{
+			"PlayerID": "9e3c7ae1a51f84e4b4653791d2589034",
+			"PlayerName": "RS-月光剑客 (中考勿踢)",
+			"isBan": false
+		},
+		{
+			"PlayerID": "cf8374ab80b94f2dc830a5a58bbd1f20",
+			"PlayerName": "木星(Jupiter)the solar system",
+			"isBan": false
+		},
+		{
+			"PlayerID": "e0a3a83e5e672a5af548328bb702dfd3",
+			"PlayerName": "神秘",
+			"isBan": false
+		},
+		{
+			"PlayerID": "454e2d0c90ab61134fec19f190ea82dd",
+			"PlayerName": "小天",
+			"isBan": false
+		},
+		{
+			"PlayerID": "08e67a1a7b5fcc537b0281a680884c2e",
+			"PlayerName": "Autunm",
+			"isBan": false
+		},
+		{
+			"PlayerID": "de0787a519a356fa386bef8aec75f4dd",
+			"PlayerName": "AX-8B",
+			"isBan": false
+		},
+		{
+			"PlayerID": "771df98f95734db78aef0ce7b1cea2ad",
+			"PlayerName": "One Forgotten Night",
+			"isBan": false
+		},
+		{
+			"PlayerID": "7171313c8d11f29fdfdd705a917ab1d5",
+			"PlayerName": "迷人的小蛋",
+			"isBan": false
+		},
+		{
+			"PlayerID": "5c8d1283593cc0b5aa5d81e46cd21102",
+			"PlayerName": "贝利亚",
+			"isBan": false
+		},
+		{
+			"PlayerID": "9ab92032a7cc72557c1f057fc8e16a3c",
+			"PlayerName": "崔玉飞",
+			"isBan": false
+		},
+		{
+			"PlayerID": "27b85d219a1b9c49afbcab3b84c4042f",
+			"PlayerName": "RS-E-labyrinth",
+			"isBan": false
+		},
+		{
+			"PlayerID": "84d6c44a0abd77994c0e3f89b2146de8",
+			"PlayerName": "花书园",
+			"isBan": false
+		},
+		{
+			"PlayerID": "f472af4e7e62c636b3ca4efe82ff733a",
+			"PlayerName": "LovelyHeart-樱火",
+			"isBan": false
+		},
+		{
+			"PlayerID": "0b140654fe672ed27244b3b388a44529",
+			"PlayerName": "请输入文本。",
+			"isBan": false
+		},
+		{
+			"PlayerID": "383d1d24887afdf5de82692392d31ca6",
+			"PlayerName": "空灵君",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a5f593b135c2bb8ea6c96ddf9cc6cc72",
+			"PlayerName": "RS石头(开学在校勿踢)",
+			"isBan": false
+		},
+		{
+			"PlayerID": "b533b6ef7ab7a84e9a5b4f6c79b641dc",
+			"PlayerName": "飞飞",
+			"isBan": false
+		},
+		{
+			"PlayerID": "789f62dde445785ff1f82b014e9c1cd7",
+			"PlayerName": "纸杯仔",
+			"isBan": false
+		},
+		{
+			"PlayerID": "6b186123259aa67731c1d2a596e78afc",
+			"PlayerName": "冰红茶 (开学勿踢)",
+			"isBan": false
+		},
+		{
+			"PlayerID": "6eadb2f375ccec89eb03947a1bc9e3d8",
+			"PlayerName": "余晖",
+			"isBan": false
+		},
+		{
+			"PlayerID": "bb372c7b933f1ea77ac233c656b02bda",
+			"PlayerName": "suisuiRS_",
+			"isBan": false
+		},
+		{
+			"PlayerID": "ebf559623939ab23706947341b35d644",
+			"PlayerName": "Boniels Seth",
+			"isBan": false
+		},
+		{
+			"PlayerID": "7b4ce0a9b6062369de9a478618dbfd10",
+			"PlayerName": "取名真难",
+			"isBan": false
+		},
+		{
+			"PlayerID": "6531d480e4fa377299ff6f67ff63e84e",
+			"PlayerName": "风狂",
+			"isBan": false
+		},
+		{
+			"PlayerID": "2bde27aa3d1af1586ce31c369663ead5",
+			"PlayerName": "一窝Q",
+			"isBan": false
+		},
+		{
+			"PlayerID": "57e4ee27c4745b7fd7e620b62cc5dc98",
+			"PlayerName": "Dr_belive",
+			"isBan": false
+		},
+		{
+			"PlayerID": "0eeec7202d19c8fe813b1eb452ae05bc",
+			"PlayerName": "心动则痛oath",
+			"isBan": false
+		},
+		{
+			"PlayerID": "34bfb02ff2032f6091c0befe12f15e79",
+			"PlayerName": "是个入",
+			"isBan": false
+		},
+		{
+			"PlayerID": "3caa9384116cdb02ed4570725cb01178",
+			"PlayerName": "Skyward_4796",
+			"isBan": false
+		},
+		{
+			"PlayerID": "73ca867defe0f6b15fa12084114bbe4f",
+			"PlayerName": "A0B9C8",
+			"isBan": false
+		},
+		{
+			"PlayerID": "1042175b8d374c4157c94564fcc91cad",
+			"PlayerName": "神夜_9",
+			"isBan": false
+		},
+		{
+			"PlayerID": "23abd36b31065a303f17229447a5b41f",
+			"PlayerName": "索夏",
+			"isBan": false
+		},
+		{
+			"PlayerID": "78aab1a02511965097fc7b61c26e4179",
+			"PlayerName": "有生之年",
+			"isBan": false
+		},
+		{
+			"PlayerID": "08ea99ae5198a50939af53d3fb549f93",
+			"PlayerName": "Sukarin",
+			"isBan": false
+		},
+		{
+			"PlayerID": "e88710bc12db3ab88f9013cea9cbd3b6",
+			"PlayerName": "苏",
+			"isBan": false
+		},
+		{
+			"PlayerID": "a4204882befd7269901a5243e15b03b2",
+			"PlayerName": "Forever十五夜",
+			"isBan": false
+		},
+		{
+			"PlayerID": "fbf704c2a5162a4d36798604db334d00",
+			"PlayerName": "Q炮",
+			"isBan": false
+		},
+		{
+			"PlayerID": "d252b2367225cf2872f5891830bac3ce",
+			"PlayerName": "浅·夏",
+			"isBan": false
+		},
+		{
+			"PlayerID": "8eabb9644ce6d21b34b6845696c54e44",
+			"PlayerName": "兔-Bug",
+			"isBan": false
+		},
+		{
+			"PlayerID": "ac6446e5b8438b5a016cd8e61f963cc6",
+			"PlayerName": "ZM",
+			"isBan": false
+		},
+		{
+			"PlayerID": "b4ca3f3248a2c215b316abb9e0f24281",
+			"PlayerName": "小果果-DL",
+			"isBan": false
+		},
+		{
+			"PlayerID": "8aca3de5a1266039a02dc51bc6d214f2",
+			"PlayerName": "一只小巡答",
+			"isBan": false
+		},
+		{
+			"PlayerID": "fcf41de6b8a28a3740a9beadedaea5ad",
+			"PlayerName": "SevenableH(迎战期末）",
+			"isBan": false
+		},
+		{
+			"PlayerID": "e4e64924b85fdfd1f8d5eb79cb79b127",
+			"PlayerName": "地狱",
+			"isBan": false
+		},
+		{
+			"PlayerID": "85051042382231ab4e172e42d752f8e4",
+			"PlayerName": "长难句（开学别踢）",
+			"isBan": false
+		},
+		{
+			"PlayerID": "5e7d2c0d4e4a6b4f24d962ac303cfc67",
+			"PlayerName": "星诺即是永远",
+			"isBan": false
+		},
+		{
+			"PlayerID": "d295edab4835c600e062aec5a22b5b97",
+			"PlayerName": "wowow",
+			"isBan": false
+		},
+		{
+			"PlayerID": "12d87404a287a2c2d9e32d5a33e66145",
+			"PlayerName": "屑消逝(开学别踢)",
+			"isBan": false
+		},
+		{
+			"PlayerID": "0cf963b5e82b4cf60df9a51e1a571604",
+			"PlayerName": "林沫",
+			"isBan": false
+		},
+		{
+			"PlayerID": "88dc19cf75628648ed358ee0165e01be",
+			"PlayerName": "RS俊峰",
+			"isBan": false
+		},
+		{
+			"PlayerID": "3c657b0d3b0d121953c2b7c1c7eece7c",
+			"PlayerName": "qaedtg11",
+			"isBan": false
+		},
+		{
+			"PlayerID": "4735f07a2b94cb1d5726e0ba171bab8e",
+			"PlayerName": "Awful_Vex",
+			"isBan": false
+		},
+		{
+			"PlayerID": "cb579ce1e30861d67e7cea331ea6a63c",
+			"PlayerName": "RS屑生气球",
+			"isBan": false
+		},
+		{
+			"PlayerID": "02e681e9416d6972a5e8d6e5c7b36bf4",
+			"PlayerName": "HYX2011",
+			"isBan": false
+		},
+		{
+			"PlayerID": "02e681e9416d6972a5e8d6e5c7b36bf4",
+			"PlayerName": "HYX2011",
+			"isBan": false
+		},
+		{
+			"PlayerName": "冲焰_DazzleDash",
+			"PlayerID": "76e40dceac8c8e15784d607c9a991db1",
+			"isBan": false
+		},
+		{
+			"PlayerName": "qwqtitRS",
+			"PlayerID": "649af721e419c94d78d72939ad4d9bfd",
+			"isBan": false
+		},
+		{
+			"PlayerName": "小玉米演insist",
+			"PlayerID": "720d8860a220c5ac1e4a1ad3d6591d87",
+			"isBan": false
+		},
+		{
+			"PlayerName": "玖",
+			"PlayerID": "7e1d8616a5a7651c417624300121a249",
+			"isBan": false
+		},
+		{
+			"PlayerName": "小鹏",
+			"PlayerID": "52728695a72c945167fcfa4511fd3f4f",
+			"isBan": false
+		},
+		{
+			"PlayerName": "爱玩RS饭制",
+			"PlayerID": "fb0ec4f56f4be76f9d491fb51132993c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Linkin",
+			"PlayerID": "9503e31ed82a62ae528d3c05e85305fd",
+			"isBan": false
+		},
+		{
+			"PlayerName": "柚子来啦",
+			"PlayerID": "b9cf48ebc050490acdfae9ac753a1fe5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ℝ𝕒𝕚𝕟-ℂ𝕚𝕥𝕪",
+			"PlayerID": "e6cf2e47e7f2610552fefd1540f38aea",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Xxsg",
+			"PlayerID": "d7f2866dbad4461fcf6cb989e677a174",
+			"isBan": false
+		},
+		{
+			"PlayerName": "孤寡棍",
+			"PlayerID": "4e338cd0e54b7385930bc5102f2cfafd",
+			"isBan": false
+		},
+		{
+			"PlayerName": "求.",
+			"PlayerID": "ee51de3e4609d45fd2e4728398ffc1ab",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Ninky Nonk~叮叮",
+			"PlayerID": "e6aa3bd8e12a1531c31d39a748cd1066",
+			"isBan": false
+		},
+		{
+			"PlayerName": "只能输入八个字-",
+			"PlayerID": "259ccf8c2c27c66163daf3bf05cc71d2",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Pistachio",
+			"PlayerID": "c70a30c1791886feece9f339e3fa7d3e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS.stage",
+			"PlayerID": "e4f87d6c0f3b83b9a467d522b1295c96",
+			"isBan": false
+		},
+		{
+			"PlayerName": "青林",
+			"PlayerID": "7f3673b24727feab65b93a382a11be43",
+			"isBan": false
+		},
+		{
+			"PlayerName": "罗米修斯博士·Site-19主管",
+			"PlayerID": "4dd03351c5947e744d5be5a5f436fab1",
+			"isBan": false
+		},
+		{
+			"PlayerName": "筱笙琼玖",
+			"PlayerID": "e4ebed64fe0c8c1b331c3a4aa2798dea",
+			"isBan": false
+		},
+		{
+			"PlayerName": "津岛善子",
+			"PlayerID": "b3fc40bfca8df188512efda2db75c2f5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "滚动的天空笙宴",
+			"PlayerID": "29e7f9dd293c02f874958950cb0808b8",
+			"isBan": false
+		},
+		{
+			"PlayerName": "zzz…",
+			"PlayerID": "01cf97a360d551e430b2c1b06c003b49",
+			"isBan": false
+		},
+		{
+			"PlayerName": "傻猫🍐🍇",
+			"PlayerID": "c1606f83dd65a4e9ad41b2f486533c51",
+			"isBan": false
+		},
+		{
+			"PlayerName": "CYm",
+			"PlayerID": "58a4d063d50acbfcc1282fc5ed8315ff",
+			"isBan": false
+		},
+		{
+			"PlayerName": "yktk",
+			"PlayerID": "9b947d97816d8a112839bbbfb9bd04d6",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Disappear",
+			"PlayerID": "37ff969467358665499e7c7795990782",
+			"isBan": false
+		},
+		{
+			"PlayerName": "坠损星空.",
+			"PlayerID": "b9ad433cd603d29c382de81309bcaa4b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "萨博芭乐进化者",
+			"PlayerID": "580742e5fff3f499160a929ebe7358dd",
+			"isBan": false
+		},
+		{
+			"PlayerName": "￴ ￴￴ 航行者",
+			"PlayerID": "16be1933c2e8317e4323a459dbbb2056",
+			"isBan": false
+		},
+		{
+			"PlayerName": "light光",
+			"PlayerID": "97965ed33dd614928114e2f867b4db04",
+			"isBan": false
+		},
+		{
+			"PlayerName": "滿月✩廢物～♫無稽之談♫",
+			"PlayerID": "1295590ae44ed8ec0d88cfeafbc4a68b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "前进&天空",
+			"PlayerID": "04f9ed249e93503fb04c5522c3b3ac92",
+			"isBan": false
+		},
+		{
+			"PlayerName": "是娜娜米厨呀(开学勿踢)",
+			"PlayerID": "137d72532a780d3178d032c6d9836875",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RES.暗域",
+			"PlayerID": "e3a4faa732485cd8e720471f805d6ac2",
+			"isBan": false
+		},
+		{
+			"PlayerName": "后椥づ后觉",
+			"PlayerID": "9511459c0990eb9ad0164720dc1cc136",
+			"isBan": false
+		},
+		{
+			"PlayerName": "五月",
+			"PlayerID": "ca1dd39d5808096370f1130627e10970",
+			"isBan": false
+		},
+		{
+			"PlayerName": "康猫的胃（开学🈲踢）",
+			"PlayerID": "b7756b37615cd5f20611bfb3bd6d92fc",
+			"isBan": false
+		},
+		{
+			"PlayerName": "五分钟左右",
+			"PlayerID": "4a5182ec89709e854962f4ff8ffcfe9c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "A.tion",
+			"PlayerID": "365a43699863cfa95588cf874ad3f657",
+			"isBan": false
+		},
+		{
+			"PlayerName": "坤坤之焚豪",
+			"PlayerID": "e2b2c6cb4a719a332a672aaf3fbe08af",
+			"isBan": false
+		},
+		{
+			"PlayerName": "爱玩RS的李大聪",
+			"PlayerID": "72e3414ed2d5677cde5f430e1545e241",
+			"isBan": false
+		},
+		{
+			"PlayerName": "玖",
+			"PlayerID": "db8de9abd2b6e044cff9842053d4d2e7",
+			"isBan": false
+		},
+		{
+			"PlayerName": "破晓&Snow-星辰",
+			"PlayerID": "ba7cb3bcd5eb7ddcdf78e9d2e11ea525",
+			"isBan": false
+		},
+		{
+			"PlayerName": "OvO键盘自动输入中",
+			"PlayerID": "7aaec8aee31301341e2057260924cc50",
+			"isBan": false
+		},
+		{
+			"PlayerName": "NC幽猫",
+			"PlayerID": "48e826c6be7782442666608036b5b228",
+			"isBan": false
+		},
+		{
+			"PlayerName": "冰妍大房.中原谷统",
+			"PlayerID": "c00d46cb9f67bdcada7f9a3a3bf75086",
+			"isBan": false
+		},
+		{
+			"PlayerName": "RS_TiCl₄",
+			"PlayerID": "206ec4e82221d9a5b5550ed2ac9b0fa9",
+			"isBan": false
+		},
+		{
+			"PlayerName": "河洲_7崇",
+			"PlayerID": "9b190e061e769cbf425e7e6771c07dd7",
+			"isBan": false
+		},
+		{
+			"PlayerName": "球",
+			"PlayerID": "da23a320039e910c12911d866931f47b",
+			"isBan": false
+		},
+		{
+			"PlayerName": "蛋仔老六",
+			"PlayerID": "7c6a0b92a3d21097edfc7d3d4fc607ce",
+			"isBan": false
+		},
+		{
+			"PlayerName": "C3_H6_O3",
+			"PlayerID": "af9361940d4401c1507188840908721c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Double Happiness",
+			"PlayerID": "b2a0a09b5ead49f34b0c7613169fcc74",
+			"isBan": false
+		},
+		{
+			"PlayerName": "？？？",
+			"PlayerID": "f2ee3cd5193c1f45811b954cda1c687e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "_ZerionX",
+			"PlayerID": "2d99dd12a9e30c0b3aa4151da5edbf18",
+			"isBan": false
+		},
+		{
+			"PlayerName": "开心球（开学别踢）",
+			"PlayerID": "4f87632b6833750bbedfc74309074854",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ya瓜瓜",
+			"PlayerID": "dbda4f172e4025d02524b6855465ff3f",
+			"isBan": false
+		},
+		{
+			"PlayerName": "rolling up",
+			"PlayerID": "5e3b0bbdafa5b32d1d5a784baf6dcbe4",
+			"isBan": false
+		},
+		{
+			"PlayerName": "v会很尴尬v",
+			"PlayerID": "7b22bf9e4c7d4823be9a622466853d6c",
+			"isBan": false
+		},
+		{
+			"PlayerName": "Boniels Seth",
+			"PlayerID": "ebf559623939ab23706947341b35d644",
+			"isBan": false
+		},
+		{
+			"PlayerName": "心动则痛oath",
+			"PlayerID": "0eeec7202d19c8fe813b1eb452ae05bc",
+			"isBan": false
+		},
+		{
+			"PlayerName": "银色粗草绳",
+			"PlayerID": "785ab3026d09e38437c206661eeb621e",
+			"isBan": false
+		},
+		{
+			"PlayerName": "故渊",
+			"PlayerID": "76fbf8efc49097ec142d489c0e254bec",
+			"isBan": false
+		},
+		{
+			"PlayerName": "ΣΦΣ",
+			"PlayerID": "368b4815ccc77d300f8f8113304622a5",
+			"isBan": false
+		},
+		{
+			"PlayerName": "让我独享经济",
+			"PlayerID": "810169805fe55f35ee4fc66008bee052",
+			"isBan": false
+		},
+		{
+			"PlayerName": "飘着透明的气球yee",
+			"PlayerID": "f827c81ebb7dec2cfd0ec148de80564c",
+			"isBan": false
+		},
+        {
+            "PlayerID": "66f71376090711c890493b66b4a32486",
+            "PlayerName": "dsc",
+            "isBan": false
+        },
+        {
+            "PlayerID": "cc1248dd4b087b56dd54af281f3e8b12",
+            "PlayerName": "残花",
+            "isBan": false
+        },
+        {
+            "PlayerID": "b03090b83a9d00c8666c08cc5d6adf0a",
+            "PlayerName": "lty♋️🐑",
+            "isBan": false
+        },
+        {
+            "PlayerID": "32e308f20c5edbe2a63fd81ce2138d94",
+            "PlayerName": "你相信光吗（已开学）",
+            "isBan": false
+        },
+        {
+            "PlayerID": "86867191e9f22dd37e3dfc56df114250",
+            "PlayerName": "ftvcrd",
+            "isBan": false
+        },
+        {
+            "PlayerID": "6722b52a74ed7ca6eb14381b1af5853b",
+            "PlayerName": "浔索",
+            "isBan": false
+        },
+        {
+            "PlayerID": "1e9df1df81b5be6ced57e4ff50817c5b",
+            "PlayerName": "玖╲~↖V↗~╱影",
+            "isBan": false
+        },
+        {
+            "PlayerID": "f755125be15624a2f6ec2f49f36f2023",
+            "PlayerName": "幻镭不会玩剑",
+            "isBan": false
+        },
+        {
+            "PlayerID": "f37807c77fd414faeea083110ee092b9",
+            "PlayerName": "Spring_Quarter",
+            "isBan": false
+        },
+        {
+            "PlayerID": "fa1c293ad9994b423e32c0581031fae5",
+            "PlayerName": "冰",
+            "isBan": false
+        },
+        {
+            "PlayerID": "0e94cc445a4e1f6574a91f53ccdac916",
+            "PlayerName": "乐给伯放司马",
+            "isBan": false
+        },
+        {
+            "PlayerID": "499a6db8f1e575882eb9e74b641346b9",
+            "PlayerName": "游戏汤姆哥",
+            "isBan": false
+        },
+        {
+            "PlayerID": "b7105bf5929a4639da5cb2f12ff81011",
+            "PlayerName": "🔥",
+            "isBan": false
+        },
+        {
+            "PlayerID": "42e0b73477be260536b7363679de7b68",
+            "PlayerName": "天使雪之心",
+            "isBan": false
+        },
+        {
+            "PlayerID": "02085f999af4f5bfaba31911396d094d",
+            "PlayerName": "KongCrand",
+            "isBan": false
+        },
+        {
+            "PlayerID": "a45ce7f668778994eb16ac89856ed547",
+            "PlayerName": "萤～",
+            "isBan": false
+        },
+        {
+            "PlayerID": "c70473efb6727358712a422e26ba280c",
+            "PlayerName": "MVZ2",
+            "isBan": false
+        },
+        {
+            "PlayerID": "9df9d37f2beb4e634952a904cdef98ce",
+            "PlayerName": "清絮遥",
+            "isBan": false
+        },
+        {
+            "PlayerID": "39a0bfcb3ae4da75aedda41f2c3acd89",
+            "PlayerName": "RS瑜",
+            "isBan": false
+        },
+        {
+            "PlayerID": "b39c63ba4618dba1148a0552a340dfb2",
+            "PlayerName": "𐂂xiaogao2011𐂂",
+            "isBan": false
+        },
+        {
+            "PlayerID": "5804badbd74a707bdf1bdc5e74e4fac3",
+            "PlayerName": "HF_rx",
+            "isBan": false
+        },
+        {
+            "PlayerID": "10e62af8f2d0ca3dedddce84ea10e271",
+            "PlayerName": "Marilyn",
+            "isBan": false
+        },
+        {
+            "PlayerID": "7e6385bf041ea4a1a58bfec8847bfdf5",
+            "PlayerName": "聋的传人旋风",
+            "isBan": false
+        },
+        {
+            "PlayerID": "cc18cb20d4cc46f26225d3878eaf5232",
+            "PlayerName": "RS-远航星",
+            "isBan": false
+        },
+        {
+            "PlayerID": "b0689793f2b85d2bcd19f4a560b802bb",
+            "PlayerName": "繁沫（开学不常在线）",
+            "isBan": false
+        },
+        {
+            "PlayerID": "da52aecb4a651dd5b1114842378bc6d5",
+            "PlayerName": "李多多ovo",
+            "isBan": false
+        },
+        {
+            "PlayerID": "e692e1aeaefac1cddb3441962bdcfba8",
+            "PlayerName": "Huahua",
+            "isBan": false
+        },
+        {
+            "PlayerID": "d22b4766c461ad490e23751646c760ea",
+            "PlayerName": "XRH6wa",
+            "isBan": false
+        },
+        {
+            "PlayerID": "f495016ce5578a43cbb25170550dd8ac",
+            "PlayerName": "Xaero_ZJ",
+            "isBan": false
+        },
+        {
+            "PlayerID": "149a939828b2e08498f3e61d979fbc86",
+            "PlayerName": "爱玩音游的小萌子",
+            "isBan": false
+        },
+        {
+            "PlayerName": "困惑的德二",
+            "PlayerID": "34ffa7197ea48e610391e7a7ceff4f3c",
+            "isBan": false
+        },
+        {
+            "PlayerName": "宇智波佐助",
+            "PlayerID": "4e20f7dfb84c641fadd2b6d76f5ac820",
+            "isBan": false
+        },
+        {
+            "PlayerName": "卖报的小画家",
+            "PlayerID": "128821923b50e2d2f128da76e7ad3029",
+            "isBan": false
+        },
+        {
+            "PlayerName": "观月台（开学勿踢）",
+            "PlayerID": "9cd5302000a11edfb9b6ac9dfdeef237",
+            "isBan": false
+        },
+        {
+            "PlayerName": "dz鄔睨",
+            "PlayerID": "903d18d1777c3efdec4d2df06e408f9c",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS☆CN(开学勿踢)",
+            "PlayerID": "749bcb482f67c8ef13ca1bafd108a17f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS.允新赫连",
+            "PlayerID": "32adc1d76197a74fe7b483eea75d20dc",
+            "isBan": false
+        },
+        {
+            "PlayerName": "OYthgh",
+            "PlayerID": "9ed800d9d5172fdb33149e6189da4760",
+            "isBan": false
+        },
+        {
+            "PlayerName": "糯滚滚_糕团✨",
+            "PlayerID": "564de9226f26545e3275f6e2eae1c9be",
+            "isBan": false
+        },
+        {
+            "PlayerName": "LightningShock",
+            "PlayerID": "b866125f1ae411367be6865f003c8306",
+            "isBan": false
+        },
+        {
+            "PlayerName": "托梦",
+            "PlayerID": "62648cc33e8996a21fbb6c9f78b5876a",
+            "isBan": false
+        },
+        {
+            "PlayerName": "再见浮莉涟",
+            "PlayerID": "38107cecbe2ceb02ba6912d48d6e4836",
+            "isBan": false
+        },
+        {
+            "PlayerName": "LanziW",
+            "PlayerID": "317d9f5353409b50e82269cf047c5cbf",
+            "isBan": false
+        },
+        {
+            "PlayerName": "29-455-38B",
+            "PlayerID": "25edb3b478ba1cb02ae4f891d5be26ed",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Collapsar",
+            "PlayerID": "c0ca9fb5bdd312d3403a04a500455f1d",
+            "isBan": false
+        },
+        {
+            "PlayerName": "开心（开学了）",
+            "PlayerID": "c623d9da92fd61a6a76b6e682a2ea9f1",
+            "isBan": false
+        },
+        {
+            "PlayerName": "foxy",
+            "PlayerID": "59f1701dfb393d58aa10f3470b406711",
+            "isBan": false
+        },
+        {
+            "PlayerName": "格子✩~",
+            "PlayerID": "9e35250c10835443839b2125505d480f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Xtxtdtrd",
+            "PlayerID": "c781f4dd873223c6dc8011e853b0fc38",
+            "isBan": false
+        },
+        {
+            "PlayerName": "乱五乱六（绘画群勿邀）",
+            "PlayerID": "3d7933890d2fb019883b6129f704752b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "沉默-^_^-憋笑",
+            "PlayerID": "918e38f02c457b58d64e1ab13208cef8",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Autunm秋天",
+            "PlayerID": "08e67a1a7b5fcc537b0281a680884c2e",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Cubic_OvO",
+            "PlayerID": "9bf3ebe96e21660ec0b10fa1cdbf3b2a",
+            "isBan": false
+        },
+        {
+            "PlayerName": "一个AP",
+            "PlayerID": "e0ef1ef1c16f632f04bf340b903e42c2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "flowey",
+            "PlayerID": "2c0947d07d5fa51008cc0a1e3a5e6fed",
+            "isBan": false
+        },
+        {
+            "PlayerName": "PsZ1145",
+            "PlayerID": "fa45be600497e1ce5bdfad27c7b0e736",
+            "isBan": false
+        },
+        {
+            "PlayerName": "己知我要投诉你",
+            "PlayerID": "a2e89032ad0194906fc77f4151b41ea8",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Shallow sea carp♡无尽猫猫",
+            "PlayerID": "cc652bd093e80da81a3ceed3809feb93",
+            "isBan": false
+        },
+        {
+            "PlayerName": "nagaguluba",
+            "PlayerID": "63ac84cedc470dbca8b3c8ae9f0bb737",
+            "isBan": false
+        },
+        {
+            "PlayerName": "大吉大利",
+            "PlayerID": "11f948e5784c59a50cb5b61cb327ef9b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "𝒹ℯ𝓌𝒾ℯ𝓇_𝓀ℯ𝓎",
+            "PlayerID": "0a2aa8e4ec7bfd8c6e03d99dec40c4ca",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Glod-Gun-Fish",
+            "PlayerID": "20c0e860a620eac0f919061a3148a08b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "红衣小女孩",
+            "PlayerID": "d57407b59ddd7aece260f35dfd7f31eb",
+            "isBan": false
+        },
+        {
+            "PlayerName": "城南花已谢",
+            "PlayerID": "20d426dfd520741ccdb32402f5deeb25",
+            "isBan": false
+        },
+        {
+            "PlayerName": "pouy",
+            "PlayerID": "9055ac37fa0c3bdb2eaccab5f4e241f0",
+            "isBan": false
+        },
+        {
+            "PlayerName": "YG_Style",
+            "PlayerID": "2b535f630ddfd061db22f7c14a9016e7",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS-小白楂",
+            "PlayerID": "130ad8196ed96ddd832e3c0a252a86ef",
+            "isBan": false
+        },
+        {
+            "PlayerName": "ZBWRNFQL",
+            "PlayerID": "5ee4eeba0ed04ba783a5e290b8f6afff",
+            "isBan": false
+        },
+        {
+            "PlayerName": "音游人_official",
+            "PlayerID": "7cde842d631066e2618edf1726e2d1c9",
+            "isBan": false
+        },
+        {
+            "PlayerName": "二表姐",
+            "PlayerID": "1e46433eb2f2336ebe38ae0b479b14ff",
+            "isBan": false
+        },
+        {
+            "PlayerName": "一只Chaos",
+            "PlayerID": "f3b1404738411d202fae68e58ee9ce24",
+            "isBan": false
+        },
+        {
+            "PlayerName": "FkluMore.#&",
+            "PlayerID": "0702a57f623a4e21b8d798d69cf8eed8",
+            "isBan": false
+        },
+        {
+            "PlayerName": "mcRs的傻鸟",
+            "PlayerID": "58fba3ffb20aa3ba352f5dda03288239",
+            "isBan": false
+        },
+        {
+            "PlayerName": "陋室铭",
+            "PlayerID": "1ac59c42cf528aface5ac18f9ddcacf4",
+            "isBan": false
+        },
+        {
+            "PlayerName": "akunin2",
+            "PlayerID": "940899ee0edf03d64428a2c3aca7dc94",
+            "isBan": false
+        },
+        {
+            "PlayerName": "空格",
+            "PlayerID": "bbd953bf66e0e4f722568666dbb6d090",
+            "isBan": false
+        },
+        {
+            "PlayerName": "：[L iE#",
+            "PlayerID": "b887c16769340856bbd055e537f95d12",
+            "isBan": false
+        },
+        {
+            "PlayerName": "苗",
+            "PlayerID": "61509cc900f5842a3815061449903a89",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Liu",
+            "PlayerID": "03f5f2be0ad236becb710e479a3e4d39",
+            "isBan": false
+        },
+        {
+            "PlayerName": "（开学）Z",
+            "PlayerID": "4fee3068eed9bce6398177f9bd40b163",
+            "isBan": false
+        },
+        {
+            "PlayerName": "摸鱼-_-星",
+            "PlayerID": "4629c5aeb81ce20ce2e337b11f35b532",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Kyuuyonn",
+            "PlayerID": "6e5f02cd33e072e9bc5aa4332429453c",
+            "isBan": false
+        },
+        {
+            "PlayerName": "咸蛋黄",
+            "PlayerID": "a5f9811ba4845a8e7c8a9359ba5a45e2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Bai",
+            "PlayerID": "681ca9b9973d4e5129b2802c19e09c59",
+            "isBan": false
+        },
+        {
+            "PlayerName": "某不科学的小王",
+            "PlayerID": "0f9ba51bb4dd321f9438d13657cd60b4",
+            "isBan": false
+        },
+        {
+            "PlayerName": "蜗牛_SnL",
+            "PlayerID": "4a704938c1003855d9c81b87f4ee3c98",
+            "isBan": false
+        },
+        {
+            "PlayerName": "我不知道🧐",
+            "PlayerID": "8db4b8942ce0e602e9ae9693d43776c0",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Rs.蝾螈.Ry",
+            "PlayerID": "0c336a9360ef46a4490ded52a2f027b3",
+            "isBan": false
+        },
+        {
+            "PlayerName": "懒得问你😓",
+            "PlayerID": "86d1569b09a0070a603769434c627849",
+            "isBan": false
+        },
+        {
+            "PlayerName": "滑稽Dino",
+            "PlayerID": "704c3d0536c125110b86f0344f3fcdc1",
+            "isBan": false
+        },
+        {
+            "PlayerName": "米麦之八创",
+            "PlayerID": "90dc7093ab5bb33d5992aa6ca84d3b17",
+            "isBan": false
+        },
+        {
+            "PlayerName": "QLGCH",
+            "PlayerID": "cb1f200dd6bb86017cfd3c04e3625a76",
+            "isBan": false
+        },
+        {
+            "PlayerName": "OGaSe",
+            "PlayerID": "99b675f064e779a0d41aa2ef727408f2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "用户已注销",
+            "PlayerID": "6378d365a33fbdb13b626e2b5a33bcf8",
+            "isBan": false
+        },
+        {
+            "PlayerName": "永争第一",
+            "PlayerID": "6bdd6e096159bf071c030e02a776f9ef",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Rei_tsuki",
+            "PlayerID": "718bb0e2215faa625b5d8b8c86245798",
+            "isBan": false
+        },
+        {
+            "PlayerName": "物极必反225",
+            "PlayerID": "e942f6c8212930f4903ef203d77e2d73",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Øparlth",
+            "PlayerID": "a2c3a352468321f2f225fc599a39455a",
+            "isBan": false
+        },
+        {
+            "PlayerName": "人类",
+            "PlayerID": "ef6f948b929ea192891cd62630352b9f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS·时行",
+            "PlayerID": "32e54a79df7e14d123c6382bab042cfc",
+            "isBan": false
+        },
+        {
+            "PlayerName": "甜水vkb",
+            "PlayerID": "7d9170ac3a85d692110dc1ae1827a52e",
+            "isBan": false
+        },
+        {
+            "PlayerName": "3rd-Weavers+R.S.T.",
+            "PlayerID": "b994e98cab286dd1170ca6ddb7dc6bdb",
+            "isBan": false
+        },
+        {
+            "PlayerName": "不翔吃耀",
+            "PlayerID": "001e67bcfee4efd9a898376e328da0e1",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Thyme_",
+            "PlayerID": "53c8150a61be33ea50b4256088145748",
+            "isBan": false
+        },
+        {
+            "PlayerName": "断潮汐音",
+            "PlayerID": "82b9c1d38df5f11341b38a8d2783e411",
+            "isBan": false
+        },
+        {
+            "PlayerName": "MrCadell",
+            "PlayerID": "37132b60e24e71b719c4a4a31e960c24",
+            "isBan": false
+        },
+        {
+            "PlayerName": "XJHleo",
+            "PlayerID": "7f4dfd0313aac83415eb83648abe02a8",
+            "isBan": false
+        },
+        {
+            "PlayerName": "忘钩",
+            "PlayerID": "e6ac8e9bd605f95c5afae46c53e0d883",
+            "isBan": false
+        },
+        {
+            "PlayerName": "窝是奥利给",
+            "PlayerID": "8bab638c5c32967051caf7d0a17a4e27",
+            "isBan": false
+        },
+        {
+            "PlayerName": "火焰海盗苦力怕",
+            "PlayerID": "033e01b80496a68880c2f6a32043f39b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "少爷",
+            "PlayerID": "4ae3104902edc906d25a3a7dd15acbdf",
+            "isBan": false
+        },
+        {
+            "PlayerName": "余厌酱ya",
+            "PlayerID": "381d3d749c2d561216c8867bfe0849bf",
+            "isBan": false
+        },
+        {
+            "PlayerName": "青林",
+            "PlayerID": "7f3673b24727feab65b93a382a11be43",
+            "isBan": false
+        },
+        {
+            "PlayerName": "心动则痛oath”",
+            "PlayerID": "0eeec7202d19c8fe813b1eb452ae05bc",
+            "isBan": false
+        },
+        {
+            "PlayerName": "QQ昵称",
+            "PlayerID": "f3bf3f05bda9d32c2475442dba540ac5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS-魔法屋",
+            "PlayerID": "3d3ed824e73641ed4c21a46c448510d3",
+            "isBan": false
+        },
+        {
+            "PlayerName": "游戏解说者雪碧",
+            "PlayerID": "2f22da6b07ef58270f8e164b3fbe5a51",
+            "isBan": false
+        },
+        {
+            "PlayerName": "诸葛诸葛HoKvf",
+            "PlayerID": "da4a32cdf69bc5ef0a1eb2e65be5abc3",
+            "isBan": false
+        },
+        {
+            "PlayerName": "喜_浅",
+            "PlayerID": "f819d55fc0738f18ca835d080fdb61b7",
+            "isBan": false
+        },
+        {
+            "PlayerName": "柠檬不萌",
+            "PlayerID": "ad6747765c6c004ea86189f436601dbf",
+            "isBan": false
+        },
+        {
+            "PlayerName": "destruction(开学勿踢)",
+            "PlayerID": "358a1aee485edd9a8ab6f538b219011b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Eghver安逸（开学勿踢）",
+            "PlayerID": "1def20c00a5f1e084bad168f318c91f0",
+            "isBan": false
+        },
+        {
+            "PlayerName": "猫大战yyds",
+            "PlayerID": "72d2ccc8a59d465ff5bb7dc297b6837b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "超红温级のもペもペ",
+            "PlayerID": "ebfc32534105501bddeb2ae46c14354e",
+            "isBan": false
+        },
+        {
+            "PlayerName": "y²c",
+            "PlayerID": "8c3ca2b96d8436644ff9db063f1ba4b5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Waterfall.",
+            "PlayerID": "d3229972191b9c680322db2eeb6f81b3",
+            "isBan": false
+        },
+        {
+            "PlayerName": "此生今世灬融小宝",
+            "PlayerID": "e2bbc74d07646e6d845f79b7401757f2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "冄股",
+            "PlayerID": "3a9749aae9bc7b94ce510e0a28b6c98a",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS-极光闪耀未来",
+            "PlayerID": "a7187156c14e59d4b84c6d5eb37077ba",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Timemory",
+            "PlayerID": "83f677bdc76e96235e4a68992d1792de",
+            "isBan": false
+        },
+        {
+            "PlayerName": "你好我不是福瑞",
+            "PlayerID": "cb9360aa315d75b33f872e15f84d6940",
+            "isBan": false
+        },
+        {
+            "PlayerName": "李鸿宇罗德",
+            "PlayerID": "19dfba9bd28ed910b37d1dd175e9a6f1",
+            "isBan": false
+        },
+        {
+            "PlayerName": "玩滚天的莱卡",
+            "PlayerID": "05ddf54d7e741b977f5a7eddfd97a068",
+            "isBan": false
+        },
+        {
+            "PlayerName": "芒种",
+            "PlayerID": "f5ebc5bc84b178d2da98d09fdbdf9f40",
+            "isBan": false
+        },
+        {
+            "PlayerName": "王智雄",
+            "PlayerID": "3496ff4b5bedf2bc83dd3b21e62f9967",
+            "isBan": false
+        },
+        {
+            "PlayerName": "何意味",
+            "PlayerID": "f3a906ad3f971a152b051579ae4a0012",
+            "isBan": false
+        },
+        {
+            "PlayerName": "孟潇雨",
+            "PlayerID": "38259cdb365bef25cbdf653fdtcn68",
+            "isBan": false
+        },
+        {
+            "PlayerName": "麻将英文怎么没有M了",
+            "PlayerID": "cf3d84188579a7b68d429959c32dc647",
+            "isBan": false
+        },
+        {
+            "PlayerName": "P球_B",
+            "PlayerID": "ded2474212454ba934f188789565086d",
+            "isBan": false
+        },
+        {
+            "PlayerName": "传输助手",
+            "PlayerID": "3b7277909bdfb688fcf399370c777b76",
+            "isBan": false
+        },
+        {
+            "PlayerName": "秘境征程Abyss(开学勿踢)",
+            "PlayerID": "72a97aa05b23823c1070d0b366b484a1",
+            "isBan": false
+        },
+        {
+            "PlayerName": "陌上人如玉，公子世无双",
+            "PlayerID": "1f01e7480a49480783ad2b3803d195bd",
+            "isBan": false
+        },
+        {
+            "PlayerName": "wqbzs qwq",
+            "PlayerID": "d6cd5e829cd54ff58d63f33547c1f6d4",
+            "isBan": false
+        },
+        {
+            "PlayerName": "孙笑川的天空",
+            "PlayerID": "38b36bd34c9774042f2d7f3f8bc0aa20",
+            "isBan": false
+        },
+        {
+            "PlayerName": "葡萄不吐蔓越莓",
+            "PlayerID": "a3b6ec969df2ca15b7c411974f9317e4",
+            "isBan": false
+        },
+        {
+            "PlayerName": "故渊",
+            "PlayerID": "76fbf8efc49097ec142d489c0e254bec",
+            "isBan": false
+        },
+        {
+            "PlayerName": "人",
+            "PlayerID": "0676b31dd45ba98e32f9533fb7b88b20",
+            "isBan": false
+        },
+        {
+            "PlayerName": "回旋遗忘刺客",
+            "PlayerID": "a582d102f8dff2a864cb0496b9477fe0",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS.普瓜",
+            "PlayerID": "477e7de5f327845a72fd95db42d01f0c",
+            "isBan": false
+        },
+        {
+            "PlayerName": "余晖",
+            "PlayerID": "715e1b5f9f98c7a4402eef13b30243ac",
+            "isBan": false
+        },
+        {
+            "PlayerName": "迈向成功",
+            "PlayerID": "75a661274b27435b192124bb827b7a41",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Peter",
+            "PlayerID": "6ca80d60482e1a51b120620d20bdb59f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "W-yyy",
+            "PlayerID": "8090cc9f2b22d408a8891dbf41d85c15",
+            "isBan": false
+        },
+        {
+            "PlayerName": "点击输入文字",
+            "PlayerID": "ea257757ac03a0f07d14954be72aa1da",
+            "isBan": false
+        },
+        {
+            "PlayerName": "啊呀",
+            "PlayerID": "ba752d2ecbf514c785524ac9b626ec8f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "超级大积极",
+            "PlayerID": "502c71e2e8abd91fb4ec814e26cddb30",
+            "isBan": false
+        },
+        {
+            "PlayerName": "中道芾",
+            "PlayerID": "5edb0d0cd10265be13440fc097325557",
+            "isBan": false
+        },
+        {
+            "PlayerName": "溯｀グ",
+            "PlayerID": "dedcf7d4a771362816eb89f404543cce",
+            "isBan": false
+        },
+        {
+            "PlayerName": "懒得打话电",
+            "PlayerID": "9f2affcceb4fdbfbd9686f114b2e73ba",
+            "isBan": false
+        },
+        {
+            "PlayerName": "-Límite azul-",
+            "PlayerID": "86452cd3f69c4f3eab5a8e0cd4799af1",
+            "isBan": false
+        },
+        {
+            "PlayerName": "［开学勿踢］RS.炫彩幻境",
+            "PlayerID": "9b04dfe4e2b94d484ed8bf9ff8575f07",
+            "isBan": false
+        },
+        {
+            "PlayerName": "轩辕剑",
+            "PlayerID": "c6cb9b6781b4c73bb279eec5a9cfcda5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "刘",
+            "PlayerID": "69cbe4e591b2b52a2ba43cf52920a366",
+            "isBan": false
+        },
+        {
+            "PlayerName": "HistoryGuy",
+            "PlayerID": "c57c6626b4dcbe926d4433947c6d3f2d",
+            "isBan": false
+        },
+        {
+            "PlayerName": "干啥",
+            "PlayerID": "00c80f94c749bc72d971e5a26ec58bc9",
+            "isBan": false
+        },
+        {
+            "PlayerName": "˃ʍ˂",
+            "PlayerID": "5f6886352f314e311972c9c76613f3ae",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Fmper",
+            "PlayerID": "e71a074119ba7f8924ccedbc46cb6dea",
+            "isBan": false
+        },
+        {
+            "PlayerName": "玩滚天的莱卡",
+            "PlayerID": "05ddf54d7e741b977f5a7eddfd97a068",
+            "isBan": false
+        },
+        {
+            "PlayerName": "间间不人",
+            "PlayerID": "8e2105be34e602b2080173d7d6eed024",
+            "isBan": false
+        },
+        {
+            "PlayerName": "LXB",
+            "PlayerID": "ed02679e541edcf1c57acb9c59f97819",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS-极光闪耀未来",
+            "PlayerID": "a7187156c14e59d4b84c6d5eb37077ba",
+            "isBan": false
+        },
+        {
+            "PlayerName": "破盾王✨南瓜怪（17代）",
+            "PlayerID": "372ddd42f7dbe5ae2fdb8e13eb707383",
+            "isBan": false
+        },
+        {
+            "PlayerName": "epic",
+            "PlayerID": "cc3ae0c4a2a0c58391eeaf4e529b73cb",
+            "isBan": false
+        },
+        {
+            "PlayerName": "78已没😱",
+            "PlayerID": "ee00dbd720c3581670a6031b3081876b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Pharaohs_",
+            "PlayerID": "0ca74d22d48731057c6cfee72c129abe",
+            "isBan": false
+        },
+        {
+            "PlayerName": "zx205",
+            "PlayerID": "0e8d9854dabd670b0601123cb2412ea2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "卡洛琳的狗",
+            "PlayerID": "7ddae1e47e9069b2be1b83edda4cb41b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "DL随机橄榄球员",
+            "PlayerID": "724a6be1b3a97263d40a28ab75b3f136",
+            "isBan": false
+        },
+        {
+            "PlayerName": "XK_小空",
+            "PlayerID": "a5410ead9b44e3ea39dbd9c0ff35cea6",
+            "isBan": false
+        },
+        {
+            "PlayerName": "A-piIXxXelL",
+            "PlayerID": "1a545dec2b6e943677dd4e3ff583ffa5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "TR月球",
+            "PlayerID": "eeddc8616697a5949e77b6528c5fc277",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RSCube",
+            "PlayerID": "f5f882d3fe313af75b8fc46d81e8a9ed",
+            "isBan": false
+        },
+        {
+            "PlayerName": "屑文明入（error 92916173）",
+            "PlayerID": "b19b6c10fa3624399524a862256f4bee",
+            "isBan": false
+        },
+        {
+            "PlayerName": "原子能",
+            "PlayerID": "466bf246e29658a6c47a83d11f84895f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "AgF",
+            "PlayerID": "7925fcf56f9db3a0454b4d62c55d4fa3",
+            "isBan": false
+        },
+        {
+            "PlayerName": "轩宝",
+            "PlayerID": "b5251fdd6228c21e0ca386befa6c3b1d",
+            "isBan": false
+        },
+        {
+            "PlayerName": "楚天-y",
+            "PlayerID": "a404a97b5d0682e5d255ec392b4b272c",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Soul",
+            "PlayerID": "b6a8f15d057e7d653ed59ac1f17f11a5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "dl小萌新",
+            "PlayerID": "7174015f8eb571a3492b3b577a90e5e9",
+            "isBan": false
+        },
+        {
+            "PlayerName": "沐洵阳（开学勿踢）",
+            "PlayerID": "f98671fc0c5f2378b1a8d9793482cd24",
+            "isBan": false
+        },
+        {
+            "PlayerName": "『Stars into Dreams』已开学",
+            "PlayerID": "cc1ff66cd9cf4173a711f1d83d8a4aca",
+            "isBan": false
+        },
+        {
+            "PlayerName": "零太狼",
+            "PlayerID": "ea38669d18d5522627f6144a60fa26e7",
+            "isBan": false
+        },
+        {
+            "PlayerName": "呐",
+            "PlayerID": "9b395bdf51b176674d8639e5721650ee",
+            "isBan": false
+        },
+        {
+            "PlayerName": "企鹅物流园",
+            "PlayerID": "eb65aba348e9369843f871aa896ae25a",
+            "isBan": false
+        },
+        {
+            "PlayerName": "石右",
+            "PlayerID": "f49a46bd0ecdb15fa8221ce5e4ac007d",
+            "isBan": false
+        },
+        {
+            "PlayerName": "小Q（上学别踢）",
+            "PlayerID": "ff5517a3e897067e17e76df7986fddd9",
+            "isBan": false
+        },
+        {
+            "PlayerName": "云噬-Lie Flste",
+            "PlayerID": "85b1de7b1159e26cc55e60fb9bd5765",
+            "isBan": false
+        },
+        {
+            "PlayerName": "一个傻福",
+            "PlayerID": "1dbdbdd585ae7fbd302f68d9e0cf328b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "是个入（开学别搞）",
+            "PlayerID": "b6c935aa08767bf9f01f55cb6a51d0f3",
+            "isBan": false
+        },
+        {
+            "PlayerName": "凉凉",
+            "PlayerID": "303fd2b7cf448e885ccc7581cbc71e7b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "坚定的芒果（复习ing）",
+            "PlayerID": "a633c887d247ff1b1d8373a0d3951826",
+            "isBan": false
+        },
+        {
+            "PlayerName": "byd",
+            "PlayerID": "4731a7acface993a25ee187f3880742b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "瞳《开学勿踢！！！》",
+            "PlayerID": "24f68eeb882dd9b193411eff1d5e7712",
+            "isBan": false
+        },
+        {
+            "PlayerName": "屑超音速",
+            "PlayerID": "cae68ee7f089404a90ee9b2bf81345fc",
+            "isBan": false
+        },
+        {
+            "PlayerName": "小徐！！！！",
+            "PlayerID": "c0c143f8b05058fd74aeb91d374b46e7",
+            "isBan": false
+        },
+        {
+            "PlayerName": "SENSibilitas",
+            "PlayerID": "de43d238229290c792bae74a987b57de",
+            "isBan": false
+        },
+        {
+            "PlayerName": "浅•夏",
+            "PlayerID": "d252b2367225cf2872f5891830bac3ce",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Rs/GB999",
+            "PlayerID": "feeaf0909263af324fba5c061d678052",
+            "isBan": false
+        },
+        {
+            "PlayerName": "恰好心动了",
+            "PlayerID": "d5c1636b5244b6aa2613b01cc1d28a12",
+            "isBan": false
+        },
+        {
+            "PlayerName": "lslss",
+            "PlayerID": "07a3ead98dc50e92310d7bb70b60b6ab",
+            "isBan": false
+        },
+        {
+            "PlayerName": "QQ昵称",
+            "PlayerID": "f3bf3f05bda9d32c2475442dba540ac5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "莉莉二",
+            "PlayerID": "f606e642a97c85239dd9ce89dd27a6f9",
+            "isBan": false
+        },
+        {
+            "PlayerName": "虚拟网络(开学)",
+            "PlayerID": "a249ed4fc15ea8f8e86fca0386096047",
+            "isBan": false
+        },
+        {
+            "PlayerName": "QQ",
+            "PlayerID": "71584eb4e4444fc92c10111fe29f54e0",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Rolling sky",
+            "PlayerID": "7d8b86c199adf93ca8c5d52193eec54d",
+            "isBan": false
+        },
+        {
+            "PlayerName": "woqbzs qwq",
+            "PlayerID": "d6cd5e829cd54ff58d63f33547c1f6d4",
+            "isBan": false
+        },
+        {
+            "PlayerName": "传输助手",
+            "PlayerID": "3b7277909bdfb688fcf399370c777b76",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS. happy.",
+            "PlayerID": "08b2f9f8a0f1ee9c918dbc8c5f7ddb68",
+            "isBan": false
+        },
+        {
+            "PlayerName": "居哥",
+            "PlayerID": "a6cee104bfcb8989980990dfbec4e660",
+            "isBan": false
+        },
+        {
+            "PlayerName": "ISTNFP",
+            "PlayerID": "79b6ee681ce36c2bfc096c83dc20fed2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "汐苒'",
+            "PlayerID": "70a87bc850e5ad40ec7a9d1471db0351",
+            "isBan": false
+        },
+        {
+            "PlayerName": "可叹、落叶飘零.",
+            "PlayerID": "02e7d0337e0b9bc53b5be87f10452ae9",
+            "isBan": false
+        },
+        {
+            "PlayerName": "RS.7🍓",
+            "PlayerID": "2e591d2795682046fe269e5ee1b1f129",
+            "isBan": false
+        },
+        {
+            "PlayerName": "覆盖文件助手",
+            "PlayerID": "50ec712ab002ebd3646666e6324b0390",
+            "isBan": false
+        },
+        {
+            "PlayerName": "我是小苏饼",
+            "PlayerID": "8736f2059db8f091749ebe864b027e1f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "j",
+            "PlayerID": "f9041f86baea00395c570f47b1053709",
+            "isBan": false
+        },
+        {
+            "PlayerName": "旺仔",
+            "PlayerID": "1397a9f05d5535de1972bce1e66d66d5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Gui_",
+            "PlayerID": "f5fa83dbfc3a4ee99b405d54325014af",
+            "isBan": false
+        },
+        {
+            "PlayerName": "我死了，霍拉旭",
+            "PlayerID": "71b23cfbb95f75772c340617a4623da7",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Ixcy",
+            "PlayerID": "d125cf846deed6c7856e7f8462e69b4f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Cola-_-",
+            "PlayerID": "594dc5cab580bce7f7f9b77d53ed7a2d",
+            "isBan": false
+        },
+        {
+            "PlayerName": "sssr",
+            "PlayerID": "08ce7e4156d7bda8998f66285aafc31",
+            "isBan": false
+        },
+        {
+            "PlayerName": "rs滚木的天空",
+            "PlayerID": "30a174f78a4d1a9841943d3c8be6a723",
+            "isBan": false
+        },
+        {
+            "PlayerName": "已知我要投诉你",
+            "PlayerID": "852f04e3c79514a434eacca5ce3a6bdf",
+            "isBan": false
+        },
+        {
+            "PlayerName": "迷红刀·魔犬至上（开学）",
+            "PlayerID": "254e0d9fac9c220f1f0b94fbcf5137d5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "洋流向西沉",
+            "PlayerID": "59b7788bd7b90fa278cfd1d8e97f40a5",
+            "isBan": false
+        },
+        {
+            "PlayerName": "夏日时光",
+            "PlayerID": "5e46dc592c0fa1038311b5d9e82ec130",
+            "isBan": false
+        },
+        {
+            "PlayerName": "萝卜鱼",
+            "PlayerID": "366d307273e3dff75c05c111c43ec1bd",
+            "isBan": false
+        },
+        {
+            "PlayerName": "WOZTE CVMNT",
+            "PlayerID": "f97e52323776ee4dbaf12f4e9150db4c",
+            "isBan": false
+        },
+        {
+            "PlayerName": "田园老吃家",
+            "PlayerID": "a24fb4cbb8e8f5b8321fcd27012bfad2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Grimheart",
+            "PlayerID": "a24306d04b74c7b97cd96e052e04a4b1",
+            "isBan": false
+        },
+        {
+            "PlayerName": "牛奶",
+            "PlayerID": "9940f48b36ecbc46466bef60fff4b038",
+            "isBan": false
+        },
+        {
+            "PlayerName": "一只屑香蕉",
+            "PlayerID": "f2f7a8446d7c977d8873d710704f5d97",
+            "isBan": false
+        },
+        {
+            "PlayerName": "我叫柯承睿",
+            "PlayerID": "8fd85674d3e4ac5027a6a52c1ee60cbf",
+            "isBan": false
+        },
+        {
+            "PlayerName": "流殇",
+            "PlayerID": "83864554280f21c3e4897714926c62b9",
+            "isBan": false
+        },
+        {
+            "PlayerName": "一只Chaos",
+            "PlayerID": "f3b1404738411d202fae68e58ee9ce24",
+            "isBan": false
+        },
+        {
+            "PlayerName": "传输助手",
+            "PlayerID": "3b7277909bdfb688fcf399370c777b76",
+            "isBan": false
+        },
+        {
+            "PlayerName": "锋痕",
+            "PlayerID": "6c4fd11b8db4ba3b33a70f3a6989d971",
+            "isBan": false
+        },
+        {
+            "PlayerName": "默④..@",
+            "PlayerID": "a63e5dfee68ac5437e91d8020f24d31b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "三只糖鼠",
+            "PlayerID": "53578316b91f252692e09c2215227f4f",
+            "isBan": false
+        },
+        {
+            "PlayerName": "May",
+            "PlayerID": "6b13aa52e30e0e5c195dd409fa1d0a6b",
+            "isBan": false
+        },
+        {
+            "PlayerName": "起什么名字好",
+            "PlayerID": "9d384b9561cdda1ef761c95be735abd6",
+            "isBan": false
+        },
+        {
+            "PlayerName": "大泰",
+            "PlayerID": "1268ee6c772a12a14192c6376e817a91",
+            "isBan": false
+        },
+        {
+            "PlayerName": "暗魔_DEVIL",
+            "PlayerID": "d3ec35371331188de847c58fe18df1e2",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Hydra-芦笋战机",
+            "PlayerID": "7f99f87c72ab07fe91acbfc6600abf39",
+            "isBan": false
+        },
+        {
+            "PlayerName": "Just  monika",
+            "PlayerID": "74ae4bb8dfb1490fb5c9b767b86a8f4d",
+            "isBan": false
+        }
+	]
+}
